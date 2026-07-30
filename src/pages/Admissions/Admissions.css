@@ -1,132 +1,79 @@
-/* ==========================
-   Admissions Page
-========================== */
-
-.admissions-container {
-    max-width: 1100px;
-    margin: 40px auto;
-    padding: 20px;
-    font-family: Arial, sans-serif;
+.admissions-page {
+    padding: 40px;
 }
 
-.admissions-container h1 {
+.hero-banner {
+    background: #0a3d62;
+    color: white;
+    padding: 50px;
+    border-radius: 10px;
     text-align: center;
-    color: #0d6efd;
-    margin-bottom: 30px;
-    font-size: 40px;
+}
+
+.hero-banner h1 {
+    color: white;
+}
+
+.hero-banner p {
+    font-size: 18px;
 }
 
 .section {
-    background-color: #ffffff;
-    padding: 25px;
-    margin-bottom: 25px;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 50px;
 }
 
 .section h2 {
-    color: #0d6efd;
-    margin-bottom: 15px;
-    border-left: 5px solid #0d6efd;
-    padding-left: 10px;
-}
-
-.section p {
-    line-height: 1.8;
-    font-size: 16px;
-}
-
-.section ol {
-    padding-left: 20px;
-}
-
-.section ol li {
-    margin-bottom: 10px;
-}
-
-/* ==========================
-   Fee Table
-========================== */
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 15px;
-}
-
-table th {
-    background-color: #0d6efd;
-    color: white;
-    padding: 12px;
-}
-
-table td {
-    padding: 12px;
-    border: 1px solid #ddd;
+    color: #0a3d62;
+    margin-bottom: 20px;
     text-align: center;
 }
 
-table tr:nth-child(even) {
-    background-color: #f8f9fa;
+.section p {
+    text-align: center;
+    line-height: 1.8;
 }
 
-table tr:hover {
-    background-color: #eef4ff;
+.list {
+    max-width: 700px;
+    margin: auto;
+    line-height: 2;
+    font-size: 18px;
 }
 
-/* ==========================
-   Button
-========================== */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.table th {
+    background: #0a3d62;
+    color: white;
+    padding: 15px;
+}
+
+.table td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+}
+
+.table tr:nth-child(even) {
+    background: #f5f5f5;
+}
 
 .download-btn {
-    background-color: #0d6efd;
+    display: block;
+    margin: 30px auto;
+    background: #0a3d62;
     color: white;
+    padding: 15px 30px;
     border: none;
-    padding: 12px 24px;
-    font-size: 16px;
-    border-radius: 6px;
+    border-radius: 8px;
     cursor: pointer;
-    transition: 0.3s;
+    font-size: 18px;
 }
 
 .download-btn:hover {
-    background-color: #084298;
-}
-
-/* ==========================
-   FAQ
-========================== */
-
-.faq-item {
-    margin-top: 15px;
-}
-
-.faq-item strong {
-    color: #0d6efd;
-}
-
-/* ==========================
-   Responsive
-========================== */
-
-@media (max-width: 768px) {
-    .admissions-container {
-        padding: 15px;
-    }
-
-    .admissions-container h1 {
-        font-size: 30px;
-    }
-
-    .section {
-        padding: 20px;
-    }
-
-    table {
-        font-size: 14px;
-    }
-
-    .download-btn {
-        width: 100%;
-    }
+    background: #08406d;
 }

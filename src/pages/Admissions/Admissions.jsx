@@ -2,46 +2,58 @@ import "./Admissions.css";
 
 function Admissions() {
   return (
-    <div className="admissions-container">
+    <div className="admissions-page">
 
-      <h1>Admissions</h1>
+      <section className="hero-banner">
+        <h1>Admissions</h1>
+        <p>
+          Begin your academic journey with AION Technology.
+          Explore the admission process, eligibility, and application details.
+        </p>
+      </section>
 
       <section className="section">
         <h2>Admission Process</h2>
-        <ol>
-          <li>Fill out the online application form.</li>
-          <li>Submit the required documents.</li>
-          <li>Document verification.</li>
+
+        <ol className="list">
+          <li>Complete the online application form.</li>
+          <li>Upload the required documents.</li>
+          <li>Document verification by the Admissions Office.</li>
           <li>Pay the admission fee.</li>
-          <li>Receive the admission confirmation.</li>
+          <li>Receive admission confirmation.</li>
         </ol>
       </section>
 
       <section className="section">
         <h2>Fee Structure</h2>
 
-        <table>
+        <table className="table">
           <thead>
             <tr>
-              <th>Course</th>
-              <th>Annual Fee</th>
+              <th>Programme</th>
+              <th>Fee Details</th>
             </tr>
           </thead>
 
           <tbody>
             <tr>
-              <td>BCA</td>
-              <td>₹50,000</td>
+              <td>Undergraduate Programmes</td>
+              <td>As per university norms</td>
             </tr>
 
             <tr>
-              <td>MCA</td>
-              <td>₹70,000</td>
+              <td>Postgraduate Programmes</td>
+              <td>As per university norms</td>
             </tr>
 
             <tr>
-              <td>MBA</td>
-              <td>₹90,000</td>
+              <td>Registration Fee</td>
+              <td>Applicable during admission</td>
+            </tr>
+
+            <tr>
+              <td>Hostel & Transport</td>
+              <td>Optional and charged separately</td>
             </tr>
           </tbody>
         </table>
@@ -51,28 +63,23 @@ function Admissions() {
         <h2>Admission Guide</h2>
 
         <p>
-          Complete the application form, upload documents,
-          verify your details, and complete the fee payment.
+          Complete the application form, upload the required documents,
+          verify your details, and complete the admission process.
         </p>
-      </section>
-
-      <section className="section">
 
         <button className="download-btn">
           Download Brochure
         </button>
-
       </section>
 
       <section className="section">
         <h2>Frequently Asked Questions</h2>
 
         <p><strong>Q:</strong> How can I apply?</p>
-        <p>A: Apply online through the admission portal.</p>
+        <p>A: Apply online through the Admissions Portal.</p>
 
         <p><strong>Q:</strong> Is hostel available?</p>
         <p>A: Yes, hostel facilities are available.</p>
-
       </section>
 
     </div>
