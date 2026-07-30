@@ -1,0 +1,132 @@
+.placement-page{
+    padding:40px;
+}
+
+.placement-banner{
+    background:#0a3d62;
+    color:white;
+    padding:50px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.placement-banner h1{
+    font-size:55px;
+    color:white;
+}
+
+.placement-banner p{
+    font-size:20px;
+}
+
+.placement-section{
+    margin-top:60px;
+}
+
+.placement-section h2{
+    text-align:center;
+    color:#0a3d62;
+    margin-bottom:30px;
+}
+
+.company-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.company-card{
+    background:#f3f3f3;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+    font-size:24px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.company-card:hover{
+    background:#0a3d62;
+    color:white;
+    transform:translateY(-5px);
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.stat-card{
+    background:#f8f8f8;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.stat-card h3{
+    color:#0a3d62;
+    font-size:40px;
+}
+
+.process{
+    max-width:500px;
+    margin:auto;
+}
+
+.process div{
+    background:#f8f8f8;
+    margin:15px 0;
+    padding:18px;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:500;
+    text-align:left;
+}
+.features{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.feature-card{
+    background:white;
+    border-radius:10px;
+    padding:25px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-8px);
+}
+
+.feature-card h3{
+    color:#0a3d62;
+    margin-bottom:15px;
+}
+.officer-card{
+    max-width:500px;
+    margin:auto;
+    background:#f8f8f8;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+.faq{
+    max-width:900px;
+    margin:auto;
+}
+
+.faq-item{
+    background:#f7f7f7;
+    padding:20px;
+    border-radius:8px;
+    margin:15px 0;
+}
+
+.faq-item h3{
+    color:#0a3d62;
+    margin-bottom:10px;
+}

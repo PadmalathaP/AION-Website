@@ -1,0 +1,63 @@
+.recruitment-page{
+    padding:40px;
+}
+
+.recruitment-banner{
+    background:#0a3d62;
+    color:white;
+    padding:50px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.recruitment-banner h1{
+    color:white;
+    font-size:55px;
+}
+
+.recruitment-section{
+    margin-top:60px;
+}
+
+.recruitment-section h2{
+    text-align:center;
+    color:#0a3d62;
+    margin-bottom:30px;
+}
+
+.job-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.job-card{
+    background:#f7f7f7;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+.job-card:hover{
+    transform:translateY(-5px);
+    transition:.3s;
+}
+
+.eligibility{
+    max-width:500px;
+    margin:auto;
+    line-height:2;
+}
+
+.steps{
+    max-width:500px;
+    margin:auto;
+}
+
+.steps div{
+    background:#f7f7f7;
+    margin:12px 0;
+    padding:18px;
+    border-radius:8px;
+}

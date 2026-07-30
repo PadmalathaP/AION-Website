@@ -13,6 +13,7 @@ import Placement from "./pages/Placement/Placement";
 import Research from "./pages/Research/Research";
 import Faculty from "./pages/Faculty/Faculty";
 import Contact from "./pages/Contact/Contact";
+import Recruitment from "./pages/Recruitment/Recruitment";
 
 function App() {
   return (
@@ -29,6 +30,7 @@ function App() {
         <Route path="/research" element={<Research />} />
         <Route path="/faculty" element={<Faculty />} />
         <Route path="/contact" element={<Contact />} />
+          <Route path="/recruitment" element={<Recruitment />} />
       </Routes>
 
       <Footer />
