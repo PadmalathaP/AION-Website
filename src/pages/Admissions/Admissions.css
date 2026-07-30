@@ -1,0 +1,132 @@
+/* ==========================
+   Admissions Page
+========================== */
+
+.admissions-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.admissions-container h1 {
+    text-align: center;
+    color: #0d6efd;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+
+.section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+    color: #0d6efd;
+    margin-bottom: 15px;
+    border-left: 5px solid #0d6efd;
+    padding-left: 10px;
+}
+
+.section p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.section ol {
+    padding-left: 20px;
+}
+
+.section ol li {
+    margin-bottom: 10px;
+}
+
+/* ==========================
+   Fee Table
+========================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th {
+    background-color: #0d6efd;
+    color: white;
+    padding: 12px;
+}
+
+table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+table tr:hover {
+    background-color: #eef4ff;
+}
+
+/* ==========================
+   Button
+========================== */
+
+.download-btn {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background-color: #084298;
+}
+
+/* ==========================
+   FAQ
+========================== */
+
+.faq-item {
+    margin-top: 15px;
+}
+
+.faq-item strong {
+    color: #0d6efd;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media (max-width: 768px) {
+    .admissions-container {
+        padding: 15px;
+    }
+
+    .admissions-container h1 {
+        font-size: 30px;
+    }
+
+    .section {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    .download-btn {
+        width: 100%;
+    }
+}
