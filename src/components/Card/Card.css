@@ -1,35 +1,85 @@
-.card {
-  background: #ffffff;
-  padding: 30px;
-  border-radius: 15px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-  transition: 0.3s;
+.card{
+
+    background:#fff;
+    border-radius:18px;
+    padding:35px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
 }
 
-.card:hover {
-  transform: translateY(-5px);
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+
 }
 
-.card-title {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 20px;
+.card h2{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:#0b4d84;
+
+    font-size:2rem;
+
+    margin-bottom:25px;
+
 }
 
-.card-title h2 {
-  color: #0b4d84;
-  font-size: 32px;
-  margin: 0;
+.icon{
+
+    color:#f39c12;
+
+    font-size:2rem;
+
 }
 
-.card-title svg {
-  font-size: 34px;
-  color: #f39c12;
+.card p{
+
+    color:#555;
+
+    line-height:2;
+
+    font-size:1.08rem;
+
 }
 
-.card-content {
-  font-size: 20px;
-  line-height: 1.8;
-  color: #555;
+.card ul{
+
+    padding-left:28px;
+
+}
+
+.card li{
+
+    margin-bottom:12px;
+
+    color:#555;
+
+    font-size:1.05rem;
+
+}
+
+@media(max-width:768px){
+
+.card{
+
+padding:25px;
+
+}
+
+.card h2{
+
+font-size:1.6rem;
+
+}
+
 }

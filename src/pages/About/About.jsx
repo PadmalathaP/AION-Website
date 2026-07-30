@@ -1,9 +1,11 @@
 import "./About.css";
+
 import {
+  FaSchool,
   FaUniversity,
-  FaEye,
-  FaBullseye,
-  FaStar,
+  FaBuilding,
+  FaCertificate,
+  FaTrophy,
 } from "react-icons/fa";
 
 import Card from "../../components/Card/Card";
@@ -11,65 +13,85 @@ import Card from "../../components/Card/Card";
 function About() {
   return (
     <div className="about">
-      {/* Hero Section */}
-      <section className="about-hero">
-        <h1>About AION Technology</h1>
-        <p>
-          Empowering students through innovation, technology, and excellence
-          in education.
-        </p>
-      </section>
 
-      {/* About Content */}
+      {/* About AIMS */}
+
       <section className="about-content">
+
+        <div className="full-card">
+          <Card icon={<FaSchool />} title="About AIMS">
+            <p>
+              AION Institute of Management Studies (AIMS) is committed to
+              delivering quality education through innovation, practical
+              learning, academic excellence and industry-oriented training.
+              Our objective is to develop skilled professionals who are ready
+              for global careers.
+            </p>
+          </Card>
+        </div>
+
+        {/* About Background */}
+
         <Card
           icon={<FaUniversity />}
-          title="Who We Are"
+          title="About AION Background"
         >
           <p>
-            AION Technology is committed to delivering high-quality education
-            in Computer Science, Artificial Intelligence, Data Science, and
-            emerging technologies. Our institution focuses on developing
-            industry-ready professionals through practical learning and
-            research.
+            AION Technology was established to bridge the gap between
+            academic education and industry requirements. The institution
+            focuses on emerging technologies, innovation, research,
+            entrepreneurship and career development through
+            student-centric learning.
           </p>
         </Card>
 
-        <Card
-          icon={<FaEye />}
-          title="Our Vision"
-        >
-          <p>
-            To become a globally recognized institution that inspires
-            innovation, creativity, and leadership in technology and research.
-          </p>
-        </Card>
+        {/* Campus */}
 
         <Card
-          icon={<FaBullseye />}
-          title="Our Mission"
+          icon={<FaBuilding />}
+          title="Campus"
         >
           <ul>
-            <li>Deliver world-class education.</li>
-            <li>Encourage research and innovation.</li>
-            <li>Build strong industry partnerships.</li>
-            <li>Prepare students for successful careers.</li>
+            <li>Modern Smart Classrooms</li>
+            <li>Advanced Computer Laboratories</li>
+            <li>Digital Library</li>
+            <li>Research & Innovation Centre</li>
+            <li>Sports & Recreation Facilities</li>
           </ul>
         </Card>
 
+        {/* Approvals */}
+
         <Card
-          icon={<FaStar />}
-          title="Why Choose Us?"
+          icon={<FaCertificate />}
+          title="Approvals & Affiliations"
         >
           <ul>
-            <li>Experienced Faculty</li>
-            <li>Modern Laboratories</li>
-            <li>Industry-Oriented Curriculum</li>
-            <li>Excellent Placement Support</li>
-            <li>Research & Innovation Center</li>
+            <li>AICTE Approved</li>
+            <li>UGC Recognized</li>
+            <li>NAAC Accredited</li>
+            <li>Affiliated to State University</li>
+            <li>Industry Collaboration Programmes</li>
           </ul>
         </Card>
+
+        {/* Awards */}
+
+        <Card
+          icon={<FaTrophy />}
+          title="Awards & Ranking"
+        >
+          <ul>
+            <li>Excellence in Technical Education Award</li>
+            <li>Top Emerging Engineering Institute</li>
+            <li>Outstanding Placement Support</li>
+            <li>Innovation & Research Recognition</li>
+            <li>Student Achievement Awards</li>
+          </ul>
+        </Card>
+
       </section>
+
     </div>
   );
 }

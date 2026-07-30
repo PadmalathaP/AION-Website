@@ -3,14 +3,14 @@ import "./Card.css";
 function Card({ icon, title, children }) {
   return (
     <div className="card">
-      <div className="card-title">
-        {icon}
-        <h2>{title}</h2>
-      </div>
 
-      <div className="card-content">
-        {children}
-      </div>
+      <h2>
+        <span className="icon">{icon}</span>
+        {title}
+      </h2>
+
+      {children}
+
     </div>
   );
 }
