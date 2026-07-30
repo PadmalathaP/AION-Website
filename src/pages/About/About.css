@@ -1,0 +1,32 @@
+.about {
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+.about-hero {
+  background: #0b4d84;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.about-hero h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.about-hero p {
+  font-size: 1.8rem;
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+.about-content {
+  max-width: 1300px;
+  margin: 50px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 30px;
+}

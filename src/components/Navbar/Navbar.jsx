@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import "./Navbar.css";
+import Button from "../Button/Button";
 
 function Navbar() {
   return (
@@ -15,9 +16,7 @@ function Navbar() {
         <li><Link to="/contact">Contact</Link></li>
       </ul>
 
-      <button className="apply-btn">
-        Apply Now
-      </button>
+      <Button text="Apply Now" />
     </nav>
   );
 }

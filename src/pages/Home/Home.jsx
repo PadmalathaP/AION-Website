@@ -1,4 +1,5 @@
 import "./Home.css";
+import Button from "../../components/Button/Button";
 
 function Home() {
   return (
@@ -9,7 +10,7 @@ function Home() {
         Empowering students with technology, innovation, and career excellence.
       </p>
 
-      <button>Explore Courses</button>
+      <Button text="Explore Courses" />
     </main>
   );
 }

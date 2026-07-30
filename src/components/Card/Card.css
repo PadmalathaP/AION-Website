@@ -1,0 +1,35 @@
+.card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.card-title h2 {
+  color: #0b4d84;
+  font-size: 32px;
+  margin: 0;
+}
+
+.card-title svg {
+  font-size: 34px;
+  color: #f39c12;
+}
+
+.card-content {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #555;
+}
