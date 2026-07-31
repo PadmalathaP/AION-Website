@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Spring Boot backend build/runtime files
+backend/target/
+backend/data/
+backend/.m2/
