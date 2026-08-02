@@ -1,0 +1,83 @@
+.programs {
+  padding: 80px 8%;
+  background: #f8f9fc;
+}
+
+.programs-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.programs-header h1 {
+  font-size: 42px;
+  color: #0b3d91;
+  margin-bottom: 15px;
+}
+
+.programs-header p {
+  font-size: 18px;
+  color: #666;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.program-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  text-align: center;
+}
+
+.program-card:hover {
+  transform: translateY(-8px);
+}
+
+.program-card h2 {
+  color: #0b3d91;
+  margin-bottom: 15px;
+}
+
+.duration {
+  display: inline-block;
+  background: #0b3d91;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.program-card p {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.program-card button {
+  width: 100%;
+}
+
+@media (max-width:768px){
+
+.programs{
+padding:60px 20px;
+}
+
+.programs-header h1{
+font-size:32px;
+}
+
+.programs-header p{
+font-size:16px;
+}
+
+}
