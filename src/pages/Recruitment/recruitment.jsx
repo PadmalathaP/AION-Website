@@ -3,7 +3,18 @@ import "./Recruitment.css";
 
 function Recruitment() {
     const [accepted, setAccepted] = useState(false);
-    const [applicantEmail, setApplicantEmail] = useState("");
+
+    const [formData, setFormData] = useState({
+        name: "",
+        email: "",
+        phone: "",
+        qualification: "",
+        percentage: "",
+        experienceMonths: "",
+        collegeName: "",
+        department: "",
+        category: "CAT_1"
+    });
 
     const handlePayment = async () => {
         try {
@@ -20,7 +31,7 @@ function Recruitment() {
                 name: "AION Recruitment Fee",
                 description: "Application Fee ₹500",
                 prefill: {
-                    email: applicantEmail,
+                    email: formData.email,
                 },
                 handler: async function (response) {
                     const verify = await fetch("http://127.0.0.1:5000/verify_payment", {
@@ -36,8 +47,39 @@ function Recruitment() {
                     const data = await verify.json();
 
                     if (data.status === "success") {
-                        alert("Payment Successful!");
-                        // TODO: Call Shyam's API here after he shares it.
+
+                        const submitResponse = await fetch(
+                            "http://localhost:8080/api/v1/applications",
+                            {
+                                method: "POST",
+                                headers: {
+                                    "Content-Type": "application/json",
+                                },
+                                body: JSON.stringify({
+                                    applicant: {
+                                        name: formData.name,
+                                        email: formData.email,
+                                        phone: formData.phone,
+                                        qualification: formData.qualification,
+                                        percentage: Number(formData.percentage),
+                                        experienceMonths: Number(formData.experienceMonths),
+                                        collegeName: formData.collegeName,
+                                        department: formData.department,
+                                        category: formData.category
+                                    },
+                                    category: formData.category,
+                                    programId: 1,
+                                    termsAccepted: accepted
+                                }),
+                            }
+                        );
+
+                        if (submitResponse.ok) {
+                            alert("Application submitted successfully!");
+                        } else {
+                            alert("Application submission failed.");
+                        }
+
                     } else {
                         alert("Payment verification failed.");
                     }
@@ -96,19 +138,112 @@ function Recruitment() {
             <section className="section">
                 <h2>Applicant Details</h2>
                 <form className="application-form">
-                    <input type="text" placeholder="Full Name" />
+                    <input
+                        type="text"
+                        placeholder="Full Name"
+                        value={formData.name}
+                        onChange={(e) =>
+                            setFormData({
+                                ...formData,
+                                name: e.target.value,
+                            })
+                        }
+                    />
                     <input
                         type="email"
                         placeholder="Email Address"
-                        value={applicantEmail}
-                        onChange={(e) => setApplicantEmail(e.target.value)}
+                        value={formData.email}
+                        onChange={(e) =>
+                            setFormData({
+                                ...formData,
+                                email: e.target.value,
+                            })
+                        }
                     />
-                    <input type="tel" placeholder="Phone Number" />
-                    <input type="text" placeholder="College Name" />
-                    <input type="text" placeholder="Department" />
-                    <input type="number" placeholder="CGPA" />
-                    <input type="file" />
-                    <button type="button" className="submit-btn">Submit Application</button>
+                    <input
+                        type="tel"
+                        placeholder="Phone Number"
+                        value={formData.phone}
+                        onChange={(e) =>
+                            setFormData({
+                                ...formData,
+                                phone: e.target.value,
+                            })
+                        }
+                    />
+                    <input
+                        type="text"
+                        placeholder="College Name"
+                        value={formData.collegeName}
+                        onChange={(e) =>
+                            setFormData({
+                                ...formData,
+                                collegeName: e.target.value,
+                            })
+                        }
+                    />
+                    <input
+                        type="text"
+                        placeholder="Department"
+                        value={formData.department}
+                        onChange={(e) =>
+                            setFormData({
+                                ...formData,
+                                department: e.target.value,
+                            })
+                        }
+                    />
+                    <input
+                        type="text"
+                        placeholder="Qualification"
+                        value={formData.qualification}
+                        onChange={(e) =>
+                            setFormData({
+                                ...formData,
+                                qualification: e.target.value,
+                            })
+                        }
+                    />
+                    <input
+                        type="number"
+                        placeholder="Experience (Months)"
+                        value={formData.experienceMonths}
+                        onChange={(e) =>
+                            setFormData({
+                                ...formData,
+                                experienceMonths: e.target.value,
+                            })
+                        }
+                    />
+                    <select
+                        value={formData.category}
+                        onChange={(e) =>
+                            setFormData({
+                                ...formData,
+                                category: e.target.value,
+                            })
+                        }
+                    >
+                        <option value="CAT_1">Category 1</option>
+                        <option value="CAT_2">Category 2</option>
+                        <option value="CAT_3">Category 3</option>
+                        <option value="CAT_4">Category 4</option>
+                        <option value="CAT_5">Category 5</option>
+                    </select>
+                    <input
+                        type="number"
+                        placeholder="Percentage"
+                        value={formData.percentage}
+                        onChange={(e) =>
+                            setFormData({
+                                ...formData,
+                                percentage: e.target.value,
+                            })
+                        }
+                    />
+                    <button type="button" className="submit-btn" disabled>
+                        Submit After Payment
+                    </button>
                 </form>
             </section>
 
