@@ -7,4 +7,5 @@ public record ApplicantRequest(
  @NotBlank @Size(max=150) String qualification,
  @NotNull @DecimalMin("0.00") @DecimalMax("100.00") BigDecimal percentage,
  @NotNull @Min(0) @Max(720) Integer experienceMonths,
- @Size(max=150) String collegeName, @Size(max=100) String department) {}
+ @Size(max=150) String collegeName, @Size(max=100) String department,
+ com.aion.recruitment.domain.Category category) {}

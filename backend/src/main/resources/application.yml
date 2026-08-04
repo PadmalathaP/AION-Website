@@ -22,3 +22,5 @@ logging:
 aion:
   cors:
     allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173}
+  payment:
+    service-base-url: ${PAYMENT_SERVICE_BASE_URL:http://127.0.0.1:5000}
