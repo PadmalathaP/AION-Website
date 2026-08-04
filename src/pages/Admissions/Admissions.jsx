@@ -1,6 +1,15 @@
 import "./Admissions.css";
 
 function Admissions() {
+
+  // Function to download brochure
+  const downloadBrochure = () => {
+    window.open(
+      "http://127.0.0.1:5000/download_brochure",
+      "_blank"
+    );
+  };
+
   return (
     <div className="admissions-page">
 
@@ -67,7 +76,10 @@ function Admissions() {
           verify your details, and complete the admission process.
         </p>
 
-        <button className="download-btn">
+        <button
+          className="download-btn"
+          onClick={downloadBrochure}
+        >
           Download Brochure
         </button>
       </section>
