@@ -23,6 +23,12 @@ dist-ssr
 *.sln
 *.sw?
 
+# Spring Boot backend build/runtime files
+backend/target/
+backend/data/
+backend/.m2/
+
+# Python service secrets/runtime files
 .env
 __pycache__/
 *.pyc
