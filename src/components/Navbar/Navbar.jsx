@@ -11,13 +11,14 @@ function Navbar() {
         <li><Link to="/programs">Programs</Link></li>
         <li><Link to="/admissions">Admissions</Link></li>
         <li><Link to="/placement">Placement</Link></li>
-          <li><Link to="/recruitment">Recruitment</Link></li>
         <li><Link to="/research">Research</Link></li>
         <li><Link to="/faculty">Faculty</Link></li>
         <li><Link to="/contact">Contact</Link></li>
       </ul>
 
-      <Button text="Apply Now" />
+      <Link to="/admissions">
+        <Button text="Apply Now" />
+      </Link>
     </nav>
   );
 }

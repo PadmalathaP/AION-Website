@@ -1,5 +1,6 @@
 import "./Home.css";
 import Button from "../../components/Button/Button";
+import { Link } from "react-router-dom";
 
 function Home() {
   return (
@@ -10,7 +11,9 @@ function Home() {
         Empowering students with technology, innovation, and career excellence.
       </p>
 
-      <Button text="Explore Courses" />
+      <Link to="/programs">
+        <Button text="Explore Courses" />
+      </Link>
     </main>
   );
 }
