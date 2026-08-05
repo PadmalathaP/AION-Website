@@ -1,10 +1,10 @@
-function Programs() {
-  return (
-    <div style={{ padding: "40px", textAlign: "center" }}>
-      <h1>Programs</h1>
-      <p>Our academic programs will be displayed here.</p>
-    </div>
-  );
-}
+import axios from "axios";
 
-export default Programs;
+const api = axios.create({
+  baseURL: "http://localhost:8080/api", // Update this when backend shares the URL
+  headers: {
+    "Content-Type": "application/json",
+  },
+});
+
+export default api;
