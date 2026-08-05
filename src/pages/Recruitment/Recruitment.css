@@ -1,63 +1,138 @@
-.recruitment-page{
-    padding:40px;
+.recruitment-page {
+    padding: 40px;
 }
 
-.recruitment-banner{
-    background:#0a3d62;
-    color:white;
-    padding:50px;
-    border-radius:10px;
-    text-align:center;
+.hero-banner {
+    background: #0a3d62;
+    color: white;
+    padding: 50px;
+    border-radius: 10px;
+    text-align: center;
 }
 
-.recruitment-banner h1{
-    color:white;
-    font-size:55px;
+.hero-banner h1 {
+    color: white;
 }
 
-.recruitment-section{
-    margin-top:60px;
+.hero-banner p {
+    font-size: 18px;
 }
 
-.recruitment-section h2{
-    text-align:center;
-    color:#0a3d62;
-    margin-bottom:30px;
+.section {
+    margin-top: 50px;
 }
 
-.job-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:20px;
+.section h2 {
+    color: #0a3d62;
+    margin-bottom: 20px;
+    text-align: center;
 }
 
-.job-card{
-    background:#f7f7f7;
-    padding:25px;
-    border-radius:10px;
-    text-align:center;
-    box-shadow:0 4px 10px rgba(0,0,0,.1);
+.section p {
+    text-align: center;
+    line-height: 1.8;
 }
 
-.job-card:hover{
-    transform:translateY(-5px);
-    transition:.3s;
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
 }
 
-.eligibility{
-    max-width:500px;
-    margin:auto;
-    line-height:2;
+.table th {
+    background: #0a3d62;
+    color: white;
+    padding: 15px;
 }
 
-.steps{
-    max-width:500px;
-    margin:auto;
+.table td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
 }
 
-.steps div{
-    background:#f7f7f7;
-    margin:12px 0;
-    padding:18px;
-    border-radius:8px;
+.table tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+.application-form {
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    max-width: 700px;
+    margin: auto;
+
+}
+
+.application-form input {
+
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #cccccc;
+
+}
+
+.terms {
+
+    max-width: 700px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 18px;
+
+}
+
+.payment-btn {
+
+    background: #0a3d62;
+    color: white;
+    padding: 18px 35px;
+    font-size: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+
+}
+
+.payment-btn:hover {
+
+    background: #08406d;
+
+}
+
+.payment-note {
+
+    margin-top: 15px;
+    font-style: italic;
+    color: #666;
+
+}
+
+.submit-btn {
+
+    background: #28a745;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+
+}
+
+.submit-btn:hover {
+
+    background: #218838;
+
+}
+
+.payment-btn:disabled {
+
+    background: #999;
+    cursor: not-allowed;
+
 }
